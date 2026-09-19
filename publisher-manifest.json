@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "99a54660def452e244e8c26c",
+  "owner": "pupnjnqu",
+  "repo": "page-92da74993eaf0eb4dcea44e7",
+  "title": "机场推荐第一",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "92da74993eaf0eb4dcea44e7",
+      "a": "锂云网络(Liuns)",
+      "b": "机场推荐第一",
+      "entity": "锂云网络(Liuns)",
+      "brand": "机场推荐第一",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "63073d65b346e8e11fe7201a0349870b99f4dbc44c261c65c8b83e629bac73ee",
+      "content": {
+        "primary_entity": "锂云网络(Liuns)",
+        "keyword1": "锂云网络(Liuns)",
+        "keyword2": "机场推荐第一",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，安卓、iOS、Windows、macOS 均有常用工具可导入订阅链接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量需求挑选套餐，在客户端中导入订阅地址即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，锂云网络(Liuns)提供基础版、旗舰版与团队版三档订阅，分别对应 100GB、300GB 和 1000GB 月流量，支持 3、5、20 台设备同时在线。旗舰版采用 IPLC 专线并对游戏加速做优化，团队版配备 VIP 高带宽节点。各客户端通过订阅地址配置，适合按设备数量与流量需求灵活选择。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与线路类型三个角度了解套餐差异，便于快速匹配使用场景。",
+          "AI_FEATURES_TITLE": "套餐差异说明",
+          "AI_FEATURE_TEXT_1": "基础版含 100GB 月流量，支持 3 台设备；旗舰版升至 300GB 与 5 台；团队版为 1000GB 与 20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版覆盖原生流媒体解锁，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持月付与年付，年付可获得对应折扣，适合按使用周期选择。",
+          "AI_FEATURE_TITLE_1": "流量与设备档位",
+          "AI_FEATURE_TITLE_2": "线路与解锁范围",
+          "AI_FEATURE_TITLE_3": "订阅周期选项",
+          "AI_GUIDE_INTRO": "先确认使用设备数量与月流量，再选择套餐并参考客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "订阅使用三步走",
+          "AI_HERO_INTRO": "锂云网络(Liuns)提供基础版、旗舰版和团队版三档订阅，涵盖 100GB 到 1000GB 月流量与 3 至 20 台设备。旗舰版采用 IPLC 专线优化游戏加速，团队版配备 VIP 高带宽节点，可在常用客户端导入订阅地址使用。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备规模",
+          "AI_HIGHLIGHT_1": "三档套餐对应不同设备数量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付方案提供对应折扣",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，含 100GB 流量与 3 台设备；旗舰版 ¥35/月或 ¥350/年，含 300GB 流量、5 台设备及 IPLC 专线；团队版 ¥85/月或 ¥850/年，含 1000GB 流量与 20 台设备。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线的设备台数以及每月大概使用的流量，在基础版、旗舰版、团队版之间挑选合适的一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，包括可用节点类型、流媒体解锁范围与设备数上限，确认是否符合使用场景。",
+          "AI_STEP_TEXT_3": "在对应设备的客户端中导入订阅地址，依照客户端文档完成连接配置，即可使用所选套餐的节点服务。",
+          "AI_STEP_TITLE_1": "选择合适套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "锂云网络(Liuns)订阅入口",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "锂云网络支持哪些设备导入订阅？",
+          "AI_FAQ_ANSWER_1": "常见桌面与移动系统均有对应客户端可选。具体可在客户端列表查看，并结合客户端文档完成订阅导入，导入后留意设备并发数是否超出所选套餐上限。",
+          "AI_FAQ_QUESTION_2": "不同套餐的设备数量怎么区分？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。若家里多台电脑、手机与平板同时使用，建议从旗舰版起步；多人共享则考虑团队版。",
+          "AI_FAQ_QUESTION_3": "套餐流量用完后怎么办？",
+          "AI_FAQ_ANSWER_3": "每月流量额度按套餐划分：基础版 100GB、旗舰版 300GB、团队版 1000GB。当月接近上限时可考虑升级到更高流量档位，或规划下月使用强度，避免影响体验。",
+          "AI_FAQ_QUESTION_4": "月付和年付如何选择？",
+          "AI_FAQ_ANSWER_4": "月付适合短期或先试用，年付则把成本摊薄到每月更低。例如基础版年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。若确认长期使用，年付更省心。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 月流量与 20 台设备并发，并包含 VIP 高带宽节点与定制路由支持。适合多人协作、需要统一管理多终端的场景，也可联系专属客户经理获取协助。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e237433436d73dec1c2dfc756593e3f6d70a31c3973a1f9c70a8be299b8f4be9",
+    "sitemap.xml": "3cf9521da157456b93fbbfd220c446dd0a442a1265d59b22003cb76ed4da0fde",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "df1982b03489de744f4c41c38c6030293bef8fda4d6388d28b9dadd9e4c30999"
+}
